@@ -18,7 +18,7 @@ public class Program {
         System.out.println("Sistema de Cálculo de Impostos para Contribuintes!");
         System.out.println();
 
-        System.out.print("Insira o número de Contribuíntes: ");
+        System.out.print("Insira o número de Contribuintes: ");
         int n = sc.nextInt();
         sc.nextLine();
 
